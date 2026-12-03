@@ -1,6 +1,6 @@
 # Sistema de Gestión de Asistencia (GA7-220501096-AA2-EV01)
 ## Repositorio Remoto
-* **GitHub:** https://github.com
+* **GitHub:** https://github.com/El-Caballerito/MIGUELPATINO-GA7-220501096-AA2-EV01.git
 
 ## Estructura del Proyecto
 * `src/conexion`: Gestión de conexión JDBC (`ConexionBD.java`).
