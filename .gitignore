@@ -1,0 +1,14 @@
+# Archivos compilados de Java
+*.class
+bin/
+out/
+target/
+
+# Bases de datos locales y temporales
+*.db
+*.sqlite
+
+# Archivos de IDE
+.idea/
+.vscode/
+*.iml
